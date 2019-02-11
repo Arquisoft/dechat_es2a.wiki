@@ -10,3 +10,6 @@
 ## SOLID
 * https://github.com/Inrupt-inc/generator-solid-angular
 * https://github.com/solid/solid-tutorial-angular
+
+## Arc42
+* https://arc42.org/examples
