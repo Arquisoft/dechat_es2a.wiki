@@ -61,7 +61,7 @@ Las actas se hacen después de cada reunión de grupo. (Normalmente cada prácti
 
 ## Decisiones:
 * Documentar los cuatro primeros apartados
-* Instalar NodeJS, npm, BrainStorm o Studio Code.
+* Instalar NodeJS, npm, WebStorm o Studio Code.
 * Utilizaremos Angular
 * BBDD MongoDB
 * Indice de prioridad
