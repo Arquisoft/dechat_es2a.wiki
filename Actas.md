@@ -70,12 +70,12 @@ Las actas se hacen después de cada reunión de grupo. (Normalmente cada prácti
 ***
 
 ## Acciones a realizar:
-* Adán ->
-* Diego M ->
-* Diego T ->
-* Gaspar ->
-* María ->
-* Miguel ->
-* Raúl ->
+* Adán -> Documentar (01-Introducción)
+* Diego M -> Documentar (03-Alcance y contexto)
+* Diego T -> Documentar (03-Alcance y contexto)
+* Gaspar -> Documentar (02-Constraints)
+* María -> Documentar (04-Estrategia de solución)
+* Miguel -> Documentar (04-Estrategia de solución)
+* Raúl -> Documentar (01-Introducción)
 
 ***
