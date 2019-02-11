@@ -42,3 +42,35 @@ Las actas se hacen después de cada reunión de grupo. (Normalmente cada prácti
 * Raúl ->
 
 ***
+
+***
+# Primera reunión
+
+## 11/2/2019
+
+## Participantes:
+* Adán
+* Diego M
+* Diego T
+* Gaspar
+* María
+* Miguel
+* Raúl
+
+***
+
+## Decisiones:
+* Documentar los cuatro primeros apartados
+
+***
+
+## Acciones a realizar:
+* Adán ->
+* Diego M ->
+* Diego T ->
+* Gaspar ->
+* María ->
+* Miguel ->
+* Raúl ->
+
+***
