@@ -79,3 +79,15 @@ Las actas se hacen después de cada reunión de grupo. (Normalmente cada prácti
 * Raúl -> Documentar (01-Introducción)
 
 ***
+
+
+## 18/2/2019
+
+## Acciones a realizar
+* Adán -> Documentar (11-Riesgos y deuda técnica)
+* Diego M -> Documentar (09-Decisiones arquitectónicas)
+* Diego T -> Documentar (09-Decisiones arquitectónicas)
+* Gaspar -> Documentar (12-Glosario)
+* María -> Documentar (10-Escenarios de calidad)
+* Miguel -> Documentar (10-Escenarios de calidad)
+* Raúl -> Documentar (11-Riesgos y deuda técnica)
