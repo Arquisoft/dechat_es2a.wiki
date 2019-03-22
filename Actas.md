@@ -91,3 +91,21 @@ Las actas se hacen después de cada reunión de grupo. (Normalmente cada prácti
 * María -> Documentar (10-Escenarios de calidad)
 * Miguel -> Documentar (10-Escenarios de calidad)
 * Raúl -> Documentar (11-Riesgos y deuda técnica)
+
+
+# Primera reunión
+
+## 22/3/2019
+
+## Participantes:
+* Diego Marcos Pérez
+* Diego Trapiello Mendoza
+* Raúl García Arenas
+
+***
+
+## Acciones a realizar:
+
+Realizar código, finalizar documentación y hacer test
+
+***
