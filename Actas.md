@@ -93,7 +93,7 @@ Las actas se hacen después de cada reunión de grupo. (Normalmente cada prácti
 * Raúl -> Documentar (11-Riesgos y deuda técnica)
 
 
-# Primera reunión
+# Reunión
 
 ## 22/3/2019
 
